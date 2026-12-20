@@ -1,0 +1,17 @@
+SERVER LOG ANALYSIS REPORT
+==================================
+Total lines      : 30
+Total words      : 187
+Total characters : 1434
+
+Severity counts:
+  INFO    : 18
+  WARNING : 8
+  ERROR   : 4
+
+Top 5 most frequent words in messages:
+  1. usage        7
+  2. cache        6
+  3. refreshed    6
+  4. user         5
+  5. login        5
